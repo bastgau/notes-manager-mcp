@@ -124,7 +124,7 @@ claude mcp add --transport http notes http://notes-manager:8000/mcp \
 The version is never written by hand: it comes from the **Git tag**.
 
 - Publishing a GitHub release tagged `vX.Y.Z` builds a multi-architecture image (`linux/amd64`,
-  `linux/arm64`) and pushes it to `ghcr.io/bastgau/notes-manager` as `X.Y.Z`, `X.Y`, `X` and `latest`.
+  `linux/arm64`) and pushes it to `ghcr.io/bastgau/notes-manager-mcp` as `X.Y.Z`, `X.Y`, `X` and `latest`.
   A pre-release (`vX.Y.Z-rc1`) does not move `latest`.
 - The Python package version is derived from the same tag with `hatch-vcs`; the release workflow passes it to
   the image build. Between two tags, a development checkout reports a version such as `1.0.1.dev3`.

@@ -1,7 +1,7 @@
 services:
   notes-manager:
     # Follows the latest release. Set NOTES_MANAGER_VERSION (for example 1 or 1.0.0) only to pin it.
-    image: ghcr.io/bastgau/notes-manager:${NOTES_MANAGER_VERSION:-latest}
+    image: ghcr.io/bastgau/notes-manager-mcp:${NOTES_MANAGER_VERSION:-latest}
     container_name: notes-manager
     restart: unless-stopped
     # The user of the image (see the Dockerfile). NOTES_DATA_DIR and the deploy key must belong to
